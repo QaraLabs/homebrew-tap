@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please use [private vulnerability reporting](https://github.com/RomanVassilchenko/homebrew-tap/security/advisories/new) instead of opening a public issue.
+Please use [private vulnerability reporting](https://github.com/QaraLabs/homebrew-tap/security/advisories/new) instead of opening a public issue.
 
 ## Supply chain
 

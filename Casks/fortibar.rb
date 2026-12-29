@@ -2,10 +2,10 @@ cask "fortibar" do
   version "1.9.0"
   sha256 "6405005fa1de0cbcc5c38e19c718de454d3fa739a47da57a618dab188524254f"
 
-  url "https://github.com/RomanVassilchenko/FortiBar/releases/download/v#{version}/FortiBar_v#{version}.dmg"
+  url "https://github.com/QaraLabs/FortiBar/releases/download/v#{version}/FortiBar_v#{version}.dmg"
   name "FortiBar"
   desc "Menu bar client for FortiGate SSL VPN, built on openfortivpn"
-  homepage "https://romanvassilchenko.github.io/FortiBar/"
+  homepage "https://qaralabs.github.io/FortiBar/"
 
   livecheck do
     url :url
