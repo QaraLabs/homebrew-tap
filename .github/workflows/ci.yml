@@ -28,9 +28,9 @@ jobs:
           HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           brew style Casks/*.rb
-          brew tap romanvassilchenko/tap "$PWD"
+          brew tap qaralabs/tap "$PWD"
           # Homebrew loads third-party taps only once trusted; a tap from a local path is trusted after tapping
-          brew trust romanvassilchenko/tap
+          brew trust qaralabs/tap
           for cask in Casks/*.rb; do
-            brew audit --cask --strict --online "romanvassilchenko/tap/$(basename "$cask" .rb)"
+            brew audit --cask --strict --online "qaralabs/tap/$(basename "$cask" .rb)"
           done
