@@ -1,6 +1,6 @@
 cask "fortibar" do
-  version "1.9.0"
-  sha256 "6405005fa1de0cbcc5c38e19c718de454d3fa739a47da57a618dab188524254f"
+  version "2.0.0"
+  sha256 "63a7a52b729f0a74f3d638413e3ab9801a054d625939801c3296fdd318ae30a2"
 
   url "https://github.com/QaraLabs/FortiBar/releases/download/v#{version}/FortiBar_v#{version}.dmg"
   name "FortiBar"
@@ -12,8 +12,9 @@ cask "fortibar" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on formula: "openfortivpn"
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   app "FortiBar.app"
   binary "#{appdir}/FortiBar.app/Contents/MacOS/FortiBar", target: "fortibar"
